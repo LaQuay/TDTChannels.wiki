@@ -1,4 +1,4 @@
-Welcome to the TDTChannels wiki!
+Bienvenidos a la página de ayuda del repositorio.
 
 ### Ayuda
 Algunos canales sólo pueden visualizarse cuando se visitan desde España, debido a que emiten contenido geolocalizado, o no emiten en ciertos momentos cuando no poseen los derechos de emisión del contenido fuera de España o por Internet.
