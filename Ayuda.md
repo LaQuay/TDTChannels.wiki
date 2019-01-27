@@ -1,14 +1,14 @@
 ## Reproducción
-### [1.1 Cómo reproducir en el navegador](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#c%C3%B3mo-reproducir-en-el-navegador)
-### [1.2 Cómo reproducir en un ordenador](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#c%C3%B3mo-reproducir-en-un-ordenador)
-### [1.3 Cómo reproducir en un móvil o tableta](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#c%C3%B3mo-reproducir-en-un-m%C3%B3vil-o-tableta)
-### [1.4 Cómo reproducir en una Smart TV](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#c%C3%B3mo-reproducir-en-una-smart-tv)
+### [1.1 Reproducir en el navegador](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#c%C3%B3mo-reproducir-en-el-navegador)
+### [1.2 Reproducir en un ordenador](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#c%C3%B3mo-reproducir-en-un-ordenador)
+### [1.3 Reproducir en un móvil o tableta](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#c%C3%B3mo-reproducir-en-un-m%C3%B3vil-o-tableta)
+### [1.4 Reproducir en una Smart TV](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#c%C3%B3mo-reproducir-en-una-smart-tv)
 ***
 
 ## Reproducción
 Algunos canales sólo pueden visualizarse cuando se visitan desde España, debido a que emiten contenido geolocalizado, o no emiten en ciertos momentos cuando no poseen los derechos de emisión del contenido fuera de España o por Internet.
 
-### Cómo reproducir en el navegador
+### Reproducir en el navegador
 Abrir la web oficial del proyecto. Una vez en la web tienes dos opciones de funcionamiento.
 
 #### Opción 1
@@ -21,11 +21,11 @@ Indicar en la URL el canal a reproducir, por ejemplo:
 
 ```http://marcvila.me/tdt/index.html?type=audio&channel=http://rac105.radiocat.net/;*.nsv```
 
-### Cómo reproducir en un ordenador
+### Reproducir en un ordenador
 Algunos enlaces funcionan directamente bajándolos con botón derecho y guardar. Posteriormente haciendo doble click en ellos y abriéndolos en un reproductor. Los que no funcionen con ese método se han de abrir con VLC: [Abrir enlaces en VLC](https://www.softzone.es/2016/12/18/ver-la-tdt-online-streaming-utilizando-tan-solo-vlc) (por *Softzone*).
 
-### Cómo reproducir en un móvil o tableta
+### Reproducir en un móvil o tableta
 Algunos enlaces funcionan directamente bajándolos manteniendo pulsado el enlace, *guardar/descargar*. Posteriormente haciendo doble click en ellos y abriéndolos en un reproductor. 
 
-### Cómo reproducir en una Smart TV
+### Reproducir en una Smart TV
 Utilizar, por ejemplo, [SSIPTV](https://www.achotv.com/ssiptv.php) (por *AchoTV*).
