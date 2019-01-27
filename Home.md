@@ -7,4 +7,4 @@ Bienvenidos a la wiki del repositorio.
 ### [1.4 Reproducir en una Smart TV](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#c%C3%B3mo-reproducir-en-una-smart-tv)
 
 ## [2. FAQs](https://github.com/LaQuay/TDTChannels/wiki/FAQs)
-### [2.1 Obtener un enlace m3u8 de un sitio web](https://github.com/LaQuay/TDTChannels/wiki/FAQs#c%C3%B3mo-puedo-obtener-un-enlace-m3u8-de-un-sitio-web)
+### [2.1 Obtener un enlace m3u8 de un sitio web](https://github.com/LaQuay/TDTChannels/wiki/FAQs#obtener-un-enlace-m3u8-de-un-sitio-web)
