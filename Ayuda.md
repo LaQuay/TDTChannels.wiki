@@ -4,6 +4,7 @@
 ### [1.3 Cómo reproducir en un móvil o tableta](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#c%C3%B3mo-reproducir-en-un-m%C3%B3vil-o-tableta)
 ### [1.4 Cómo reproducir en una Smart TV](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#c%C3%B3mo-reproducir-en-una-smart-tv)
 ## FAQS
+### [2.1 Cómo puedo obtener un enlace m3u8 de un sitio web](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#c%C3%B3mo-puedo-obtener-un-enlace-m3u8-de-un-sitio-web)
 ***
 
 ## Reproducción
