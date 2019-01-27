@@ -1,5 +1,5 @@
 ## FAQS
-### [2.1 Obtener un enlace m3u8 de un sitio web](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#c%C3%B3mo-puedo-obtener-un-enlace-m3u8-de-un-sitio-web)
+### [2.1 Obtener un enlace m3u8 de un sitio web](https://github.com/LaQuay/TDTChannels/wiki/FAQs#obtener-un-enlace-m3u8-de-un-sitio-web)
 ***
 
 ## FAQs
