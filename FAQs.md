@@ -14,6 +14,6 @@ _Usando Firefox_
 6) Copiar la URL del 1r archivo .m3u8 que aparezca
 
 ### Sólo hay un enlace por *stream*, más calidad?
-La lista tiene enlaces adaptativos, siempre que es posible. En un mismo enlace hay varios streamings a diferentes resoluciones y _bitrates_. Así el reproductor _IPTV_ que uses se puede adaptar a la mejor calidad de vídeo según vaya la conexión a internet.
-En algunos reproductores puedes elegir el _bitrate_ a mano (como en _smplayer_)
+La lista tiene enlaces adaptativos, siempre que es posible. En un mismo enlace hay varios streamings a diferentes resoluciones y _bitrates_. Así el reproductor _IPTV_ que uses se puede adaptar a la mejor calidad de vídeo según vaya la conexión a internet. En algunos reproductores puedes elegir el _bitrate_ a mano (como en _smplayer_).
+
 Otra opción de forzar que siempre salga en HD es abrir el enlace adaptativo con el _Notepad_ y extraerle el enlace HD.
