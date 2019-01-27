@@ -34,7 +34,7 @@ Utilizar, por ejemplo, [SSIPTV](https://www.achotv.com/ssiptv.php) (por *AchoTV*
 
 ## FAQs
 
-### Cómo puedo obtener un enlace m3u8 de un sitio web.
+### Cómo puedo obtener un enlace m3u8 de un sitio web
 _Usando Firefox_
 1) Ver el stream en el navegador
 2) Abrir "Consola web" (Ctrl+May+K)
