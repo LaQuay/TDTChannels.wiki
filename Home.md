@@ -8,3 +8,4 @@ Bienvenidos a la wiki del repositorio.
 
 ## [2. FAQs](https://github.com/LaQuay/TDTChannels/wiki/FAQs)
 ### [2.1 Obtener un enlace m3u8 de un sitio web](https://github.com/LaQuay/TDTChannels/wiki/FAQs#obtener-un-enlace-m3u8-de-un-sitio-web)
+### [2.2 Calidad de _streams_](https://github.com/LaQuay/TDTChannels/wiki/FAQs#s%C3%B3lo-hay-un-enlace-por-stream-m%C3%A1s-calidad)
