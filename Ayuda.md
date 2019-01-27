@@ -1,10 +1,12 @@
+## Reproducción
 ### [1.1 Cómo reproducir en el navegador](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#c%C3%B3mo-reproducir-en-el-navegador)
 ### [1.2 Cómo reproducir en un ordenador](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#c%C3%B3mo-reproducir-en-un-ordenador)
 ### [1.3 Cómo reproducir en un móvil o tableta](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#c%C3%B3mo-reproducir-en-un-m%C3%B3vil-o-tableta)
 ### [1.4 Cómo reproducir en una Smart TV](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#c%C3%B3mo-reproducir-en-una-smart-tv)
-
+## FAQS
 ***
 
+## Reproducción
 Algunos canales sólo pueden visualizarse cuando se visitan desde España, debido a que emiten contenido geolocalizado, o no emiten en ciertos momentos cuando no poseen los derechos de emisión del contenido fuera de España o por Internet.
 
 ### Cómo reproducir en el navegador
@@ -28,3 +30,14 @@ Algunos enlaces funcionan directamente bajándolos manteniendo pulsado el enlace
 
 ### Cómo reproducir en una Smart TV
 Utilizar, por ejemplo, [SSIPTV](https://www.achotv.com/ssiptv.php) (por *AchoTV*).
+
+## FAQs
+
+### Cómo puedo obtener un enlace m3u8 de un sitio web.
+_Usando Firefox_
+1) Ver el stream en el navegador
+2) Abrir "Consola web" (Ctrl+May+K)
+3) Seleccionar la pestaña "Red"
+4) Escribir "m3u8" (sin comillas) en el filtro
+5) Recargar la página con el stream
+6) Copiar la URL del 1r archivo .m3u8 que aparezca
