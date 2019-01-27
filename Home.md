@@ -1,4 +1,6 @@
-Bienvenidos a la wiki del repositorio.
+Bienvenidos a la wiki del repositorio. Aquí encontraréis la información más relevante para este proyecto.
+
+Si se desea colaborar, [aquí](https://github.com/LaQuay/TDTChannels/blob/master/CONTRIBUTING.md) está la guía.
 
 ## [1. Ayuda](https://github.com/LaQuay/TDTChannels/wiki/Ayuda)
 ### [1.1 Reproducir en el navegador](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-el-navegador)
