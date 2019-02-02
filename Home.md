@@ -3,10 +3,12 @@ Bienvenidos a la wiki del repositorio. Aquí encontraréis la información más 
 Si se desea colaborar, aquí está la guía, [contribuyendo a TDTChannels](https://github.com/LaQuay/TDTChannels/blob/master/CONTRIBUTING.md).
 
 ## [1. Ayuda](https://github.com/LaQuay/TDTChannels/wiki/Ayuda)
-### [1.1 Reproducir en el navegador](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-el-navegador)
-### [1.2 Reproducir en un ordenador](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-un-ordenador)
-### [1.3 Reproducir en un móvil o tableta](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-un-m%C3%B3vil-o-tableta)
-### [1.4 Reproducir en una Smart TV](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-una-smart-tv)
+### [Leyenda de la tabla](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#leyenda-de-la-tabla)
+### Reproducción
+#### [1.1 Reproducir en el navegador](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-el-navegador)
+#### [1.2 Reproducir en un ordenador](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-un-ordenador)
+#### [1.3 Reproducir en un móvil o tableta](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-un-m%C3%B3vil-o-tableta)
+#### [1.4 Reproducir en una Smart TV](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-una-smart-tv)
 
 ## [2. FAQs](https://github.com/LaQuay/TDTChannels/wiki/FAQs)
 ### [2.1 Obtener un enlace m3u8 de un sitio web](https://github.com/LaQuay/TDTChannels/wiki/FAQs#obtener-un-enlace-m3u8-de-un-sitio-web)
