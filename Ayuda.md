@@ -1,7 +1,7 @@
 ## Leyenda de la tabla
 En la columna de **INFO** se muestra información extra del canal.
-- _Reproductor_: El canal solo se puede reproducir en ciertos reproductores, y no vía HTTP.
-- _Códec_: El canal necesita de un códec especial para ser reproducido.
+- _REPRO_: El canal solo se puede reproducir en ciertos reproductores, y no vía HTTP.
+- _CODEC_: El canal necesita de un códec especial para ser reproducido.
 
 ## Reproducción
 ### [1.1 Reproducir en el navegador](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-el-navegador)
