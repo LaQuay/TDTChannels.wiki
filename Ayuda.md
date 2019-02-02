@@ -1,6 +1,6 @@
 ## Leyenda de la tabla
 En la columna de **INFO** se muestra información extra del canal.
-- _REPRO_: El canal solo se puede reproducir en ciertos reproductores, y no vía HTTP.
+- _REPRO_: El canal solo se puede reproducir en ciertos reproductores, y no vía navegador convencional.
 - _CODEC_: El canal necesita de un códec especial para ser reproducido.
 
 ## Reproducción
