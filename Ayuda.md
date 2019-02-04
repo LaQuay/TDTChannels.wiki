@@ -1,5 +1,6 @@
 ## Leyenda de la tabla
 En la columna de **INFO** se muestra información extra del canal.
+- _GEO_: El canal deja de emitir temporalmente por derechos audiovisuales.
 - _REPRO_: El canal solo se puede reproducir en ciertos reproductores, y no vía navegador convencional.
 - _CODEC_: El canal necesita de un códec especial para ser reproducido.
 
