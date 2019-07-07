@@ -24,12 +24,15 @@ Un enlace está geolocalizado (GEO) y otro no (GLOBAL).
 + El que no lo está es un enlace global y sirve para todo el mundo.
 
 **¿Y entonces si vivo en España solo tengo que usar el geolocalizado, no?**
+
 NO. Además depende del canal, es decir, si la cadena de televisión tiene los derechos de emisión de un programa solo para España pues utilizará el enlace GEO, si tiene los derechos para todo el mundo pues utilizará el enlace GLOBAL.
 
 **¿Y si vivo fuera de España que enlace utilizo?**
+
 Si vives fuera de España solo puedes usar el enlace GLOBAL, el GEO te da igual porque en ninguna situación te va a funcionar mientras tu IP siga estando fuera de España. Solo podrás ver lo que emitan por el enlace GLOBAL.
 
 **¿Y porque en los enlaces emiten cosas distintas?**
+
 No emiten cosas distintas, solo las reproducen, pueden darse 2 situaciones:
 1. Los enlaces son DVR, son enlaces con los que puedes rebobinar el canal entre 1 y 4 horas, si uno de los dos enlaces deja de emitir y pasa al otro (GEO a GLOBAL o viceversa) entonces se verá lo que se ha emitido las horas anteriores a que se dejase de emitir por ese enlace.
 2. Emite 40 segundos y se para, estos 40 segundos son los últimos 40 segundos que se han emitido por ese enlace, en este caso tendrás que cambiar por el otro enlace.
