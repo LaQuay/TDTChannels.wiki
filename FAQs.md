@@ -1,20 +1,14 @@
 ## FAQS
-### [2.1 Obtener un enlace m3u8 de un sitio web](https://github.com/LaQuay/TDTChannels/wiki/FAQs#obtener-un-enlace-m3u8-de-un-sitio-web)
+### [2.1 ¿Porqué hay varios enlaces para una misma cadena?](https://github.com/LaQuay/TDTChannels/wiki/FAQs#diferencia-entre-una-emisi%C3%B3n-geo-y-no-geo)
 ### [2.2 Diferencia entre una emisión GEO y no GEO](https://github.com/LaQuay/TDTChannels/wiki/FAQs#diferencia-entre-una-emisi%C3%B3n-geo-y-no-geo)
 ### [2.3 Sólo hay un enlace por stream, más calidad?](https://github.com/LaQuay/TDTChannels/wiki/FAQs#s%C3%B3lo-hay-un-enlace-por-stream-m%C3%A1s-calidad)
-
+### [2.4 Obtener un enlace m3u8 de un sitio web](https://github.com/LaQuay/TDTChannels/wiki/FAQs#obtener-un-enlace-m3u8-de-un-sitio-web)
 ***
 
 ## FAQs
 
-### Obtener un enlace m3u8 de un sitio web
-_Usando Firefox_
-1) Ver el stream en el navegador
-2) Abrir "Consola web" (Ctrl+May+K)
-3) Seleccionar la pestaña "Red"
-4) Escribir "m3u8" (sin comillas) en el filtro
-5) Recargar la página con el stream
-6) Copiar la URL del 1r archivo .m3u8 que aparezca
+### ¿Porqué hay varios enlaces para una misma cadena?
+Pueden ser diferentes motivos. El más común es que el explicado en la sección [2.2 Diferencia entre una emisión GEO y no GEO](https://github.com/LaQuay/TDTChannels/wiki/FAQs#diferencia-entre-una-emisi%C3%B3n-geo-y-no-geo). Aunque también puede ser debido a que se emita en dos calidades diferentes.
 
 ### Diferencia entre una emisión GEO y no GEO.
 Un enlace está geolocalizado (GEO) y otro no (GLOBAL).
@@ -41,3 +35,12 @@ No emiten cosas distintas, solo las reproducen, pueden darse 2 situaciones:
 La lista tiene enlaces adaptativos, siempre que es posible. En un mismo enlace hay varios streamings a diferentes resoluciones y _bitrates_. Así el reproductor _IPTV_ que uses se puede adaptar a la mejor calidad de vídeo según vaya la conexión a internet. En algunos reproductores puedes elegir el _bitrate_ a mano (como en _smplayer_).
 
 Otra opción de forzar que siempre salga en HD es abrir el enlace adaptativo con el _Notepad_ y extraerle el enlace HD.
+
+### Obtener un enlace m3u8 de un sitio web
+_Usando Firefox_
+1) Ver el stream en el navegador
+2) Abrir "Consola web" (Ctrl+May+K)
+3) Seleccionar la pestaña "Red"
+4) Escribir "m3u8" (sin comillas) en el filtro
+5) Recargar la página con el stream
+6) Copiar la URL del 1r archivo .m3u8 que aparezca
