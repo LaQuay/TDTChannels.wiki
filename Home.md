@@ -4,7 +4,7 @@ Si se desea colaborar, aquí está la guía, [contribuyendo a TDTChannels](https
 
 ## [Ayuda](https://github.com/LaQuay/TDTChannels/wiki/Ayuda)
 ### [1.1 Leyenda de la tabla](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#leyenda-de-la-tabla)
-### [1.2](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducci%C3%B3n) Reproducción
+### [1.2 Reproducción](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducci%C3%B3n)
 #### [1.2.1 Reproducir en el navegador](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-el-navegador)
 #### [1.2.2 Reproducir en un ordenador](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-un-ordenador)
 #### [1.2.3 Reproducir en un móvil o tableta](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-un-m%C3%B3vil-o-tableta)
