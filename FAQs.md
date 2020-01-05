@@ -5,36 +5,33 @@
 ### [2.4 Obtener un enlace m3u8 de un sitio web](https://github.com/LaQuay/TDTChannels/wiki/FAQs#obtener-un-enlace-m3u8-de-un-sitio-web)
 ***
 
-### ¿Porqué hay varios enlaces para una misma cadena?
+### 2.1 - ¿Porqué hay varios enlaces para una misma cadena?
 Pueden ser diferentes motivos. El más común es que el explicado en la sección [2.2 Diferencia entre una emisión GEO y no GEO](https://github.com/LaQuay/TDTChannels/wiki/FAQs#diferencia-entre-una-emisi%C3%B3n-geo-y-no-geo). Aunque también puede ser debido a que se emita en dos calidades diferentes.
 
-### Diferencia entre una emisión GEO y no GEO.
+### 2.2 - Diferencia entre una emisión GEO y no GEO.
 Un enlace está geolocalizado (GEO) y otro no (GLOBAL).
 
 **Resumen**
 + El GEO se utiliza para saber si estás en España y así dejarte acceder al stream.
 + El que no lo está es un enlace global y sirve para todo el mundo.
 
-**¿Y entonces si vivo en España solo tengo que usar el geolocalizado, no?**
-
+**¿Si vivo en España solo tengo que usar el geolocalizado, no?**
 NO. Además depende del canal, es decir, si la cadena de televisión tiene los derechos de emisión de un programa solo para España pues utilizará el enlace GEO, si tiene los derechos para todo el mundo pues utilizará el enlace GLOBAL.
 
 **¿Y si vivo fuera de España que enlace utilizo?**
-
 Si vives fuera de España solo puedes usar el enlace GLOBAL, el GEO te da igual porque en ninguna situación te va a funcionar mientras tu IP siga estando fuera de España. Solo podrás ver lo que emitan por el enlace GLOBAL.
 
 **¿Y porque en los enlaces emiten cosas distintas?**
-
 No emiten cosas distintas, solo las reproducen, pueden darse 2 situaciones:
 1. Los enlaces son DVR, son enlaces con los que puedes rebobinar el canal entre 1 y 4 horas, si uno de los dos enlaces deja de emitir y pasa al otro (GEO a GLOBAL o viceversa) entonces se verá lo que se ha emitido las horas anteriores a que se dejase de emitir por ese enlace.
 2. Emite 40 segundos y se para, estos 40 segundos son los últimos 40 segundos que se han emitido por ese enlace, en este caso tendrás que cambiar por el otro enlace.
 
-### Sólo hay un enlace por *stream*, más calidad?
-La lista tiene enlaces adaptativos, siempre que es posible. En un mismo enlace hay varios streamings a diferentes resoluciones y _bitrates_. Así el reproductor _IPTV_ que uses se puede adaptar a la mejor calidad de vídeo según vaya la conexión a internet. En algunos reproductores puedes elegir el _bitrate_ a mano (como en _smplayer_).
+### 2.3 - Sólo hay un enlace por *stream*, más calidad?
+La lista tiene enlaces adaptativos, siempre que es posible. En un mismo enlace hay varios streamings a diferentes resoluciones y _bitrates_. Así el reproductor _IPTV_ que uses se puede adaptar a la mejor calidad de vídeo según vaya la conexión a Internet. En algunos reproductores puedes elegir el _bitrate_ a mano (como en _smplayer_).
 
 Otra opción de forzar que siempre salga en HD es abrir el enlace adaptativo con el _Notepad_ y extraerle el enlace HD.
 
-### Obtener un enlace m3u8 de un sitio web
+### 2.4 - Obtener un enlace m3u8 de un sitio web
 _Usando Firefox_
 1) Ver el stream en el navegador
 2) Abrir "Consola web" (Ctrl+May+K)
