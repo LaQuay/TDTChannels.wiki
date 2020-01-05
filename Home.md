@@ -11,5 +11,6 @@ Si se desea colaborar, aquí está la guía, [contribuyendo a TDTChannels](https
 #### [1.4 Reproducir en una Smart TV](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-una-smart-tv)
 
 ## [2. FAQs](https://github.com/LaQuay/TDTChannels/wiki/FAQs)
-### [2.1 Obtener un enlace m3u8 de un sitio web](https://github.com/LaQuay/TDTChannels/wiki/FAQs#obtener-un-enlace-m3u8-de-un-sitio-web)
-### [2.2 Calidad de _streams_](https://github.com/LaQuay/TDTChannels/wiki/FAQs#s%C3%B3lo-hay-un-enlace-por-stream-m%C3%A1s-calidad)
+### [2.1 Diferencia entre una emisión GEO y no GEO](https://github.com/LaQuay/TDTChannels/wiki/FAQs#diferencia-entre-una-emisi%C3%B3n-geo-y-no-geo)
+### [2.2 Sólo hay un enlace por stream, más calidad?](https://github.com/LaQuay/TDTChannels/wiki/FAQs#s%C3%B3lo-hay-un-enlace-por-stream-m%C3%A1s-calidad)
+### [2.3 Obtener un enlace m3u8 de un sitio web](https://github.com/LaQuay/TDTChannels/wiki/FAQs#obtener-un-enlace-m3u8-de-un-sitio-web)
