@@ -1,11 +1,9 @@
 ## FAQS
-### [2.1 ¿Porqué hay varios enlaces para una misma cadena?](https://github.com/LaQuay/TDTChannels/wiki/FAQs#diferencia-entre-una-emisi%C3%B3n-geo-y-no-geo)
+### [2.1 ¿Porqué hay varios enlaces para una misma cadena?](https://github.com/LaQuay/TDTChannels/wiki/FAQs#porqu%C3%A9-hay-varios-enlaces-para-una-misma-cadena)
 ### [2.2 Diferencia entre una emisión GEO y no GEO](https://github.com/LaQuay/TDTChannels/wiki/FAQs#diferencia-entre-una-emisi%C3%B3n-geo-y-no-geo)
 ### [2.3 Sólo hay un enlace por stream, más calidad?](https://github.com/LaQuay/TDTChannels/wiki/FAQs#s%C3%B3lo-hay-un-enlace-por-stream-m%C3%A1s-calidad)
 ### [2.4 Obtener un enlace m3u8 de un sitio web](https://github.com/LaQuay/TDTChannels/wiki/FAQs#obtener-un-enlace-m3u8-de-un-sitio-web)
 ***
-
-## FAQs
 
 ### ¿Porqué hay varios enlaces para una misma cadena?
 Pueden ser diferentes motivos. El más común es que el explicado en la sección [2.2 Diferencia entre una emisión GEO y no GEO](https://github.com/LaQuay/TDTChannels/wiki/FAQs#diferencia-entre-una-emisi%C3%B3n-geo-y-no-geo). Aunque también puede ser debido a que se emita en dos calidades diferentes.
