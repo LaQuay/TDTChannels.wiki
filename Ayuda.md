@@ -1,8 +1,9 @@
 ## Leyenda de la tabla
 En la columna de **INFO** se muestra información extra del canal.
-- _GEO_: El canal deja de emitir temporalmente por derechos audiovisuales.
+- _GEO_: El canal deja de emitir temporalmente por derechos audiovisuales. Puede ser debido a que corten la emisión o que el usuario acceda desde un territorio extranjero.
 - _REPRO_: El canal solo se puede reproducir en ciertos reproductores, y no vía navegador convencional.
 - _CODEC_: El canal necesita de un códec especial para ser reproducido.
+- _W3U_: El contenido está disponible en lista W3U.
 
 ## Reproducción
 ### [1.1 Reproducir en el navegador](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-el-navegador)
@@ -15,7 +16,7 @@ En la columna de **INFO** se muestra información extra del canal.
 Algunos canales sólo pueden visualizarse cuando se visitan desde España, debido a que emiten contenido geolocalizado, o no emiten en ciertos momentos cuando no poseen los derechos de emisión del contenido fuera de España o por Internet.
 
 ### Reproducir en el navegador
-Abrir la web oficial del proyecto. Una vez en la web tienes dos opciones de funcionamiento.
+Abrir la web oficial del proyecto ```http://marcvila.me/tdt/```, tienes dos opciones de funcionamiento.
 
 #### Opción 1
 Introducir el enlace del *stream* deseado en el campo de introducción de texto y dar click en cargar.
@@ -33,5 +34,8 @@ Algunos enlaces funcionan directamente bajándolos con botón derecho y guardar.
 ### Reproducir en un móvil o tableta
 Algunos enlaces funcionan directamente bajándolos manteniendo pulsado el enlace, *guardar/descargar*. Posteriormente haciendo doble click en ellos y abriéndolos en un reproductor. 
 
+#### [TDTChannels-APP](https://github.com/LaQuay/TDTChannels-APP/releases)
+
 ### Reproducir en una Smart TV
-Utilizar, por ejemplo, [SSIPTV](https://www.achotv.com/ssiptv.php) (por *AchoTV*).
+- [SSIPTV](https://www.achotv.com/ssiptv.php) (por *AchoTV*).
+- IPTV Smarters
