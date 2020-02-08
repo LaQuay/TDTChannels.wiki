@@ -15,13 +15,9 @@ En la columna de **INFO** se muestra información extra del canal.
 Algunos canales sólo pueden visualizarse cuando se visitan desde España, debido a que emiten contenido geolocalizado, o no emiten en ciertos momentos cuando no poseen los derechos de emisión del contenido fuera de España o por Internet.
 
 ### Reproducir en el navegador
-Abrir la web oficial del proyecto ```http://www.tdtchannels.com/```, tienes dos opciones de funcionamiento.
+Abrir la web oficial del proyecto ```http://www.tdtchannels.com/```, a la izquierda aparece el listado de canales disponibles a reproducir, seleccionar uno y a disfrutarlo.
 
-#### Opción 1
-Introducir el enlace del *stream* deseado en el campo de introducción de texto y dar click en cargar.
-
-#### Opción 2
-Indicar en la URL el canal a reproducir, por ejemplo:
+Si deseas intrucir un enlace propio puedes hacerlo vía URL, de la siguiente forma:
 
 ```http://www.tdtchannels.com/?type=video&channel={URL_DEL_STREAM}```
 
