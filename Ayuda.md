@@ -17,7 +17,7 @@ Algunos canales sólo pueden visualizarse cuando se visitan desde España, debid
 ### Reproducir en el navegador
 Abrir la web oficial del proyecto [www.tdtchannels.com](http://www.tdtchannels.com/), a la izquierda aparece el listado de canales disponibles a reproducir, seleccionar uno y a disfrutarlo.
 
-Si deseas intrucir un enlace propio puedes hacerlo vía URL, de la siguiente forma:
+Si deseas introducir un enlace propio puedes hacerlo vía URL, de la siguiente forma:
 
 ```http://www.tdtchannels.com/?type=video&channel={URL_DEL_STREAM}```
 
@@ -29,11 +29,25 @@ Algunos enlaces funcionan directamente bajándolos con botón derecho y guardar.
 ### Reproducir en un móvil o tableta
 Algunos enlaces funcionan directamente bajándolos manteniendo pulsado el enlace, *guardar/descargar*. Posteriormente haciendo doble click en ellos y abriéndolos en un reproductor. 
 
-#### [TDTChannels-APP](https://github.com/LaQuay/TDTChannels-APP/releases)
+#### Android
+##### [TDTChannels-APP](https://github.com/LaQuay/TDTChannels-APP/releases)
 Para instalar la aplicación debes acceder al enlace indicado arriba. Aparecerá un elemento con ```vX.Y.Z - Fecha```, la primera que aparece es la más reciente. Entonces en la que deseas instalar, tendrás que darle al botón ```assets``` y descargar el ```.apk```.
+
+#### iOS
+__En construcción__
+
+### Reproducir en Fire TV
+##### TiviMate.
+El usuario ```cansat``` ha hecho un tutorial para poder disfrutar de esta lista en Fire Stick. 
+
+Aquí está: [TDTChannels en Firestick con TiviMate](https://telegra.ph/IPTV-en-kodi-y-en-fire-lista-de-canales-de-TDT-gratuitos-11-26)
 
 ### Reproducir en una Smart TV
 - [SSIPTV](https://www.achotv.com/ssiptv.php) (por *AchoTV*).
 - IPTV Smarters
 
-### Re
+### Otros
+#### Tvheadend + Synology
+El usuario ```ferpar``` ha realizado un tutorial para hacer funcionar esta lista en un TVHeadend instalado en un NAS de Synology. 
+
+Aquí está: [TDTChannels con TVHeadend y Synology](https://leemefer.blogspot.com/2019/08/iptv-tvheadend-synology.html)
