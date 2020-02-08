@@ -36,18 +36,23 @@ Para instalar la aplicación debes acceder al enlace indicado arriba. Aparecerá
 #### iOS
 __En construcción__
 
-### Reproducir en Fire TV
+### Reproducir en Smart TV
+#### Reproducir en Android TV
+##### [TDTChannels-APP](https://github.com/LaQuay/TDTChannels-APP/releases)
+Está preparada para funcionar en Android TV.
+
+#### Reproducir en Apple TV
+[GSE](https://apps.apple.com/es/app/gse-smart-iptv/id1028734023).
+
+#### Reproducir en Fire TV
 ##### TiviMate.
-El usuario ```cansat``` ha hecho un tutorial para poder disfrutar de esta lista en Fire Stick. 
+El usuario ```cansat``` ha hecho un tutorial para poder disfrutar de esta lista en Fire Stick. [TDTChannels en Firestick con TiviMate](https://telegra.ph/IPTV-en-kodi-y-en-fire-lista-de-canales-de-TDT-gratuitos-11-26)
 
-Aquí está: [TDTChannels en Firestick con TiviMate](https://telegra.ph/IPTV-en-kodi-y-en-fire-lista-de-canales-de-TDT-gratuitos-11-26)
+#### Reproducir en WebOS
+[SSIPTV](https://www.achotv.com/ssiptv.php) (por *AchoTV*).
 
-### Reproducir en una Smart TV
-- [SSIPTV](https://www.achotv.com/ssiptv.php) (por *AchoTV*).
-- IPTV Smarters
+IPTV Smarters
 
 ### Otros
 #### Tvheadend + Synology
-El usuario ```ferpar``` ha realizado un tutorial para hacer funcionar esta lista en un TVHeadend instalado en un NAS de Synology. 
-
-Aquí está: [TDTChannels con TVHeadend y Synology](https://leemefer.blogspot.com/2019/08/iptv-tvheadend-synology.html)
+El usuario ```ferpar``` ha realizado un tutorial para hacer funcionar esta lista en un TVHeadend instalado en un NAS de Synology. [TDTChannels con TVHeadend y Synology](https://leemefer.blogspot.com/2019/08/iptv-tvheadend-synology.html)
