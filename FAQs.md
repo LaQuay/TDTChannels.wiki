@@ -9,11 +9,11 @@
 Pueden ser diferentes motivos. El más común es que el explicado en la sección [2.2 Diferencia entre una emisión GEO y no GEO](https://github.com/LaQuay/TDTChannels/wiki/FAQs#diferencia-entre-una-emisi%C3%B3n-geo-y-no-geo). Aunque también puede ser debido a que se emita en dos calidades diferentes.
 
 ### 2.2 - Diferencia entre una emisión GEO y no GEO.
-Un enlace está geolocalizado (GEO) y otro no (GLOBAL).
+Un enlace está geolocalizado (GEO, solo España), y otro no (GLOBAL).
 
 **Resumen**
-+ El GEO se utiliza para saber si estás en España y así dejarte acceder al stream.
-+ El que no lo está es un enlace global y sirve para todo el mundo.
+- Se emite en general por el canal NO GEO, abierto a todo el mundo.
+- Cuando hay algo GEO, se emite por el GEO, y los NO GEO dejan de ir (o repiten contenido).
 
 **¿Si vivo en España solo tengo que usar el geolocalizado, no?**
 NO. Además depende del canal, es decir, si la cadena de televisión tiene los derechos de emisión de un programa solo para España pues utilizará el enlace GEO, si tiene los derechos para todo el mundo pues utilizará el enlace GLOBAL.
