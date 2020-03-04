@@ -51,10 +51,9 @@ El usuario ```cansat``` ha hecho un tutorial para poder disfrutar de esta lista 
 #### Reproducir en WebOS
 [SSIPTV](https://www.achotv.com/ssiptv.php).
 
-IPTV Smarters
-
 [ottplayer](https://ottplayer.es/)
 
+IPTV Smarters
 
 ### Otros
 #### Tvheadend + Synology
