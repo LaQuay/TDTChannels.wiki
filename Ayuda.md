@@ -49,9 +49,12 @@ Está preparada para funcionar en Android TV.
 El usuario ```cansat``` ha hecho un tutorial para poder disfrutar de esta lista en Fire Stick. [TDTChannels en Firestick con TiviMate](https://telegra.ph/IPTV-en-kodi-y-en-fire-lista-de-canales-de-TDT-gratuitos-11-26)
 
 #### Reproducir en WebOS
-[SSIPTV](https://www.achotv.com/ssiptv.php) (por *AchoTV*).
+[SSIPTV](https://www.achotv.com/ssiptv.php).
 
 IPTV Smarters
+
+[ottplayer](https://ottplayer.es/)
+
 
 ### Otros
 #### Tvheadend + Synology
