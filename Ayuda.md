@@ -10,6 +10,7 @@ En la columna de **INFO** se muestra información extra del canal.
 ### [1.2 Reproducir en un ordenador](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-un-ordenador)
 ### [1.3 Reproducir en un móvil o tableta](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-un-m%C3%B3vil-o-tableta)
 ### [1.4 Reproducir en una Smart TV](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-una-smart-tv)
+### [1.5 Reproducir en otros dispositivos](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-una-smart-tv)
 ***
 
 Algunos canales sólo pueden visualizarse cuando se visitan desde España, debido a que emiten contenido geolocalizado, o no emiten en ciertos momentos cuando no poseen los derechos de emisión del contenido fuera de España o por Internet.
