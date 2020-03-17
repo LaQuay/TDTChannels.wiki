@@ -56,6 +56,8 @@ El usuario ```cansat``` ha hecho un tutorial para poder disfrutar de esta lista 
 
 IPTV Smarters
 
-### Otros
+### Reproducir en otros dispositivos
+#### Enigma2
+
 #### Tvheadend + Synology
 El usuario ```ferpar``` ha realizado un tutorial para hacer funcionar esta lista en un TVHeadend instalado en un NAS de Synology. [TDTChannels con TVHeadend y Synology](https://leemefer.blogspot.com/2019/08/iptv-tvheadend-synology.html)
