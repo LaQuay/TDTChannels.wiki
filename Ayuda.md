@@ -41,7 +41,7 @@ _En construcción_
 ### Reproducir en Smart TV
 #### Reproducir en Android TV
 ##### [TDTChannels-APP](https://github.com/LaQuay/TDTChannels-APP/releases)
-Está preparada para funcionar en Android TV. Sin embargo no aparece en el menú de aplicaciones. Para que te aparezca has de cambiar de Launcher al [Sideload Launcher](https://play.google.com/store/apps/details?id=eu.chainfire.tv.sideloadlauncher&hl=es)
+Está preparada para funcionar en Android TV. Sin embargo no aparece en el menú de aplicaciones. Para que te aparezca has de cambiar de Launcher al [Sideload Launcher](https://play.google.com/store/apps/details?id=eu.chainfire.tv.sideloadlauncher&hl=es).
 
 #### Reproducir en Apple TV
 [GSE](https://apps.apple.com/es/app/gse-smart-iptv/id1028734023).
