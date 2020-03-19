@@ -6,10 +6,10 @@ En la columna de **INFO** se muestra información extra del canal.
 - _W3U_: El contenido está disponible en lista W3U.
 
 ## Reproducción
-### [1.1 Reproducir en el navegador](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-el-navegador)
-### [1.2 Reproducir en un ordenador](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-un-ordenador)
-### [1.3 Reproducir en un móvil o tableta](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-un-m%C3%B3vil-o-tableta)
-### [1.4 Reproducir en una Smart TV](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-una-smart-tv)
+### [1.1 Reproducir en Navegador Web](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-el-navegador)
+### [1.2 Reproducir en Ordenador](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-un-ordenador)
+### [1.3 Reproducir en Móvil o Tablet](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-un-m%C3%B3vil-o-tableta)
+### [1.4 Reproducir en Smart TV](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-una-smart-tv)
 ### [1.5 Reproducir en otros dispositivos](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-otros-dispositivos)
 ***
 
