@@ -35,12 +35,13 @@ Algunos enlaces funcionan directamente bajándolos manteniendo pulsado el enlace
 Para instalar la aplicación debes acceder al enlace indicado arriba. Aparecerá un elemento con ```vX.Y.Z - Fecha```, la primera que aparece es la más reciente. Entonces en la que deseas instalar, tendrás que darle al botón ```assets``` y descargar el ```.apk```.
 
 #### iOS
-__En construcción__
+
+_En construcción_
 
 ### Reproducir en Smart TV
 #### Reproducir en Android TV
 ##### [TDTChannels-APP](https://github.com/LaQuay/TDTChannels-APP/releases)
-Está preparada para funcionar en Android TV.
+Está preparada para funcionar en Android TV. Sin embargo no aparece en el menú de aplicaciones. Para que te aparezca has de cambiar de Launcher al [Sideload Launcher](https://play.google.com/store/apps/details?id=eu.chainfire.tv.sideloadlauncher&hl=es)
 
 #### Reproducir en Apple TV
 [GSE](https://apps.apple.com/es/app/gse-smart-iptv/id1028734023).
