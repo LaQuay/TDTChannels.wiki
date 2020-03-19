@@ -15,7 +15,7 @@ En la columna de **INFO** se muestra información extra del canal.
 
 Algunos canales sólo pueden visualizarse cuando se visitan desde España, debido a que emiten contenido geolocalizado, o no emiten en ciertos momentos cuando no poseen los derechos de emisión del contenido fuera de España o por Internet.
 
-### Reproducir en el navegador
+### Reproducir en Navegador Web
 Abrir la web oficial del proyecto [www.tdtchannels.com](http://www.tdtchannels.com/), a la izquierda aparece el listado de canales disponibles a reproducir, seleccionar uno y a disfrutarlo.
 
 Si deseas introducir un enlace propio puedes hacerlo vía URL, de la siguiente forma:
@@ -24,10 +24,10 @@ Si deseas introducir un enlace propio puedes hacerlo vía URL, de la siguiente f
 
 ```http://www.tdtchannels.com/?type=audio&channel={URL_DEL_STREAM}```
 
-### Reproducir en un ordenador
+### Reproducir en PC (Ordenador)
 Algunos enlaces funcionan directamente bajándolos con botón derecho y guardar. Posteriormente haciendo doble click en ellos y abriéndolos en un reproductor. Los que no funcionen con ese método se han de abrir con VLC: [Abrir enlaces en VLC](https://www.softzone.es/2016/12/18/ver-la-tdt-online-streaming-utilizando-tan-solo-vlc) (por *Softzone*).
 
-### Reproducir en un móvil o tableta
+### Reproducir en Móvil o Tablet
 Algunos enlaces funcionan directamente bajándolos manteniendo pulsado el enlace, *guardar/descargar*. Posteriormente haciendo doble click en ellos y abriéndolos en un reproductor. 
 
 #### Android
