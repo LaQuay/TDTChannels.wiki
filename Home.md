@@ -10,7 +10,7 @@ Si se desea colaborar, aquí está la guía, [contribuyendo a TDTChannels](https
 #### [1.2.1 Reproducir en Navegador Web](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-navegador-web)
 #### [1.2.2 Reproducir en PC (Ordenador)](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-pc-ordenador)
 #### [1.2.3 Reproducir en Móvil o Tableta](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-m%C3%B3vil-o-tablet)
-#### [1.2.4 Reproducir en Smart TV](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-smart-tv)
+#### [1.2.4 Reproducir en Televisión](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-televisi%C3%B3n)
 #### [1.2.5 Reproducir en otros dispositivos](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-otros-dispositivos)
 ### [1.3 Aplicaciones](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducci%C3%B3n)
 
