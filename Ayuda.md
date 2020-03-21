@@ -38,7 +38,7 @@ Para instalar la aplicación debes acceder al enlace indicado arriba. Aparecerá
 
 _En construcción_
 
-### Reproducir en Smart TV
+### Reproducir en Televisión
 #### Reproducir en Android TV
 ##### [TDTChannels-APP](https://github.com/LaQuay/TDTChannels-APP/releases)
 Está preparada para funcionar en Android TV. Sin embargo no aparece en el menú de aplicaciones. Para que te aparezca has de cambiar de Launcher al [Sideload Launcher](https://play.google.com/store/apps/details?id=eu.chainfire.tv.sideloadlauncher&hl=es).
@@ -47,15 +47,20 @@ Está preparada para funcionar en Android TV. Sin embargo no aparece en el menú
 [GSE](https://apps.apple.com/es/app/gse-smart-iptv/id1028734023).
 
 #### Reproducir en Fire TV
-##### TiviMate.
+##### TiviMate
 El usuario ```cansat``` ha hecho un tutorial para poder disfrutar de esta lista en Fire Stick. [TDTChannels en Firestick con TiviMate](https://telegra.ph/IPTV-en-kodi-y-en-fire-lista-de-canales-de-TDT-gratuitos-11-26)
 
 #### Reproducir en WebOS
-[SSIPTV](https://www.achotv.com/ssiptv.php).
+[SSIPTV](https://www.achotv.com/ssiptv.php)
 
 [ottplayer](https://ottplayer.es/)
 
 IPTV Smarters
+
+#### Reproducir en Chromecast
+[gse](https://play.google.com/store/apps/details?id=com.gsetech.smartiptv&hl=es)
+[IPTV Extreme](https://play.google.com/store/apps/details?id=com.pecana.iptvextreme&hl=es)
+[Wiseplay](https://play.google.com/store/apps/details?id=com.wiseplay&hl=es)
 
 ### Reproducir en otros dispositivos
 #### Enigma2
