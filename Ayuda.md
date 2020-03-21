@@ -59,7 +59,9 @@ IPTV Smarters
 
 #### Reproducir en Chromecast
 [gse](https://play.google.com/store/apps/details?id=com.gsetech.smartiptv&hl=es)
+
 [IPTV Extreme](https://play.google.com/store/apps/details?id=com.pecana.iptvextreme&hl=es)
+
 [Wiseplay](https://play.google.com/store/apps/details?id=com.wiseplay&hl=es)
 
 ### Reproducir en otros dispositivos
