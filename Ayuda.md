@@ -25,7 +25,13 @@ Si deseas introducir un enlace propio puedes hacerlo vía URL, de la siguiente f
 ```http://www.tdtchannels.com/?type=audio&channel={URL_DEL_STREAM}```
 
 ### Reproducir en PC (Ordenador)
-Algunos enlaces funcionan directamente bajándolos con botón derecho y guardar. Posteriormente haciendo doble click en ellos y abriéndolos en un reproductor. Los que no funcionen con ese método se han de abrir con VLC: [Abrir enlaces en VLC](https://www.softzone.es/2016/12/18/ver-la-tdt-online-streaming-utilizando-tan-solo-vlc) (por *Softzone*).
+Algunos enlaces funcionan directamente bajándolos con botón derecho y guardar. Posteriormente haciendo doble click en ellos y abriéndolos en un reproductor. 
+
+#### VLC
+Los que no funcionen con ese método se han de abrir con VLC: [Abrir enlaces en VLC](https://www.softzone.es/2016/12/18/ver-la-tdt-online-streaming-utilizando-tan-solo-vlc) (por *Softzone*).
+
+#### MyIPTV
+Este es un programa gratuito que se puede descargar desde la Microsoft Store, concretamente desde aquí [MyIPTV](https://www.microsoft.com/en-us/p/myiptv-player/9pjj2nmbf0tr). Además, el usuario `@baenac2002` ha creado un [magnífico tutorial](https://www.youtube.com/watch?v=Vuhn7X5nDAs) para poder instalarlo, y así disfrutar de esta lista y de su programación.
 
 ### Reproducir en Móvil o Tablet
 Algunos enlaces funcionan directamente bajándolos manteniendo pulsado el enlace, *guardar/descargar*. Posteriormente haciendo doble click en ellos y abriéndolos en un reproductor. 
