@@ -41,8 +41,7 @@ Algunos enlaces funcionan directamente bajándolos manteniendo pulsado el enlace
 Para instalar la aplicación debes acceder al enlace indicado arriba. Aparecerá un elemento con ```vX.Y.Z - Fecha```, la primera que aparece es la más reciente. Entonces en la que deseas instalar, tendrás que darle al botón ```assets``` y descargar el ```.apk```.
 
 #### iOS
-
-_En construcción_
+##### [TDTChannels](https://testflight.apple.com/join/rvIHQRLj)
 
 ### Reproducir en Televisión
 #### Reproducir en Android TV
