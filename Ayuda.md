@@ -1,9 +1,5 @@
 ## Leyenda de la tabla
-En la columna de **INFO** se muestra información extra del canal.
-- _GEO_: El canal deja de emitir temporalmente por derechos audiovisuales. Puede ser debido a que corten la emisión o que el usuario acceda desde un territorio extranjero.
-- _REPRO_: El canal solo se puede reproducir en ciertos reproductores, y no vía navegador convencional.
-- _CODEC_: El canal necesita de un códec especial para ser reproducido.
-- _W3U_: El contenido está disponible en lista W3U.
+La explicación de las etiquetas incluidas en los campos `M3U8`, `STREAM` y `INFO` la podéis encontrar aquí [guía para contribuir](https://github.com/LaQuay/TDTChannels/blob/master/CONTRIBUTING.md).
 
 ## Reproducción
 ### [1.1 Reproducir en Navegador Web](https://github.com/LaQuay/TDTChannels/wiki/Ayuda#reproducir-en-navegador-web)
