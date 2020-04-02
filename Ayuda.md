@@ -52,7 +52,7 @@ Está preparada para funcionar en Android TV. Sin embargo no aparece en el menú
 
 2- Crear manualmente un icono con [TvAppRepo](https://github.com/itvlab/tvapprepo/)
 
-##### [TDTChannels](https://github.com/LaQuay/TDTChannels-APP/releases)
+##### [TDTChannels Open](https://github.com/LaQuay/TDTChannels-APP/releases)
 Está preparada para funcionar en Android TV. Sin embargo no aparece en el menú de aplicaciones. Para que te aparezca tienes dos opciones:
 
 1- Cambiar de Launcher al [Sideload Launcher](https://play.google.com/store/apps/details?id=eu.chainfire.tv.sideloadlauncher&hl=es)
