@@ -33,7 +33,10 @@ Este es un programa gratuito que se puede descargar desde la Microsoft Store, co
 Algunos enlaces funcionan directamente bajándolos manteniendo pulsado el enlace, *guardar/descargar*. Posteriormente haciendo doble click en ellos y abriéndolos en un reproductor. 
 
 #### Android
-##### [TDTChannels-APP](https://github.com/LaQuay/TDTChannels-APP/releases)
+##### [TDTChannels](https://www.tdtchannels.com)
+Versión actualizada de TDTChannels. Incluye las últimas mejoras del proyecto.
+
+##### [TDTChannels Open](https://github.com/LaQuay/TDTChannels-APP/releases)
 Para instalar la aplicación debes acceder al enlace indicado arriba. Aparecerá un elemento con ```vX.Y.Z - Fecha```, la primera que aparece es la más reciente. Entonces en la que deseas instalar, tendrás que darle al botón ```assets``` y descargar el ```.apk```.
 
 #### iOS
@@ -41,7 +44,15 @@ Para instalar la aplicación debes acceder al enlace indicado arriba. Aparecerá
 
 ### Reproducir en Televisión
 #### Reproducir en Android TV
-##### [TDTChannels-APP](https://github.com/LaQuay/TDTChannels-APP/releases)
+##### [TDTChannels](https://www.tdtchannels.com)
+Versión actualizada de TDTChannels. Incluye las últimas mejoras del proyecto.
+Está preparada para funcionar en Android TV. Sin embargo no aparece en el menú de aplicaciones. Para que te aparezca tienes dos opciones:
+
+1- Cambiar de Launcher al [Sideload Launcher](https://play.google.com/store/apps/details?id=eu.chainfire.tv.sideloadlauncher&hl=es)
+
+2- Crear manualmente un icono con [TvAppRepo](https://github.com/itvlab/tvapprepo/)
+
+##### [TDTChannels](https://github.com/LaQuay/TDTChannels-APP/releases)
 Está preparada para funcionar en Android TV. Sin embargo no aparece en el menú de aplicaciones. Para que te aparezca tienes dos opciones:
 
 1- Cambiar de Launcher al [Sideload Launcher](https://play.google.com/store/apps/details?id=eu.chainfire.tv.sideloadlauncher&hl=es)
