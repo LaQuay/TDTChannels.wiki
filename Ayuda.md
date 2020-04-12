@@ -53,16 +53,19 @@ Está preparada para funcionar en Android TV. Sin embargo no aparece en el menú
 2- Crear manualmente un icono con [TvAppRepo](https://github.com/itvlab/tvapprepo/)
 
 ##### [TDTChannels Open](https://github.com/LaQuay/TDTChannels-APP/releases)
-Está preparada para funcionar en Android TV. Sin embargo no aparece en el menú de aplicaciones. Para que te aparezca tienes dos opciones:
-
-1- Cambiar de Launcher al [Sideload Launcher](https://play.google.com/store/apps/details?id=eu.chainfire.tv.sideloadlauncher&hl=es)
-
-2- Crear manualmente un icono con [TvAppRepo](https://github.com/itvlab/tvapprepo/)
+Mismo caso que para TDTChannels normal.
 
 #### Reproducir en Apple TV
 [GSE](https://apps.apple.com/es/app/gse-smart-iptv/id1028734023).
 
 #### Reproducir en Fire TV
+##### [TDTChannels](https://www.tdtchannels.com)
+Versión actualizada de TDTChannels. Incluye las últimas mejoras del proyecto.
+Está preparada para funcionar en Fire TV. Sin embargo (temporalmente) el funcionamiento no es correcto a no ser que tengas un ratón virtual instalado. A continuación dejo el tutorial hecho por ```cansat``` [Instalar apk de movil en el fire tv stick, como manejarlo y verlo bien](https://telegra.ph/Instalar-apk-de-movil-en-el-fire-y-como-manejarlo-11-28)
+
+##### [TDTChannels Open](https://github.com/LaQuay/TDTChannels-APP/releases)
+Mismo caso que para TDTChannels normal.
+
 ##### TiviMate
 El usuario ```cansat``` ha hecho un tutorial para poder disfrutar de esta lista en Fire Stick. [TDTChannels en Firestick con TiviMate](https://telegra.ph/IPTV-en-kodi-y-en-fire-lista-de-canales-de-TDT-gratuitos-11-26)
 
